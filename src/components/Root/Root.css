@@ -1,0 +1,9 @@
+.root_main {
+  display: flex;
+  gap: 20px;
+}
+
+nav a.active {
+  color: brown;
+  text-decoration: underline;
+}
